@@ -74,5 +74,59 @@ Second, select the smartphone model/name from the top dropdown menu. This menu i
 Ensure all prompted permissions are granted once you open the app for the first time. This is especially important in smooth functioning of the app.
 
 
+***
+
+
+# Use The Apps
+
+This section informs you about how to use the installed apps and how to troubleshoot. 
+
+## Smartwatch App
+
+### Mode Selection
+
+After launching the watch app, it will prompt you to select one of the two modes (**WatchOnly** or **+PhoneUpperArm**). 
+
+* **WatchOnly Mode** uses only smartwatch data to estimate arm poses. Only select the WatchOnly mode, if no phone is connected. In WatchOnly mode, also make sure it is connected to the local WiFi. If the watch is still connected to a phone via Bluetooth, the watch might show that it is streaming data, but the data does not arrive on the remote machine.The WatchOnly mode is designed to work with only the left arm for now. 
+
+* **+PhoneUarm Mode** the smartwatch needs to be connected to a smartphone. The watch will then stream its data to the phone, and the phone adds its own IMU data and broadcasts it to the connected computer via WiFi. For more instructions see the details in the Phone App section.
+
+### Calibration
+
+Once the mode is selected, please calibrate the app by pressing **Recalibrate**. It’s a two-step process demonstrated below: 
+
+1. When you press start, hold the watch in front of your chest at a 90 degree angle (ref to figure labeled 1). Wait until the watch vibrates
+
+2. Now stretch the arm forward, perpendicular to the hip. Make sure you hold the watch level. The watch stops vibrating once you found the right position (ref to figure labeled 2). In **+PhoneUarm Mode**, please remain in this position for just a bit longer until the phone finished calibrating and the watch vibrated a final time.
+
+![calibration steps](https://github.com/wearable-motion-capture/.github/blob/main/profile/httpdocs/calibration.png)
+
+_Note: If the watch keeps vibrating, it is to indicate that your watch face/wrist is not perpendicular and/or not level (directly facing upwards)._
+
+For now, we assume a fixed body orientation. So, if you want to use the watch while facing into another direction, just press **Recalibrate** after turning changing your body orientation.
+
+_Note: During visualization, one can easily get excited and not concentrate on keeping body pose consistent (precisely shoulder position and orientation). This may affect the performance of estimations._
+
+## Phone App
+
+The smartphone app becomes relevant when you selected the +PhoneUarm mode on your watch. Make sure the watch is connected to the smartphone via Bluetooth. The watch will then stream its data to the phone, and the phone adds its own IMU data and broadcasts the combined data to the connected computer via WiFi. 
+
+In the +PhoneUarm the smartphone needs to be strapped just below the shoulder, on the same arm’s triceps as your watch. With your arms straight down. 
+
+After launching the app, you need to update the broadcast IP and hand mode (left or right) by pressing the Set **IP and Hand Mode button**. 
+
+![phone app screenshot](https://github.com/wearable-motion-capture/.github/blob/main/profile/httpdocs/phone_setup/phone_screenshot.jpg)
+
+### Troubleshooting
+
+In case things do not seem to be function well, here a few details you can check: 
+* The connection tab at the top of the screen displays active connection with the smartwatch. If you see “Awaiting Watch App” even when the smartwatch app is active (and +PhoneUarm mode is selected), there may be a few possible issues:
+* The watch may not be properly connected/paired with the phone
+* The apps needs a restart
+* The smartphone app and smartwatch app were downloaded to the system by different users (signatures). Therefore, ensure both the smartphone and smartwatch apps are installed by the same system and user in Android Studio.
+
+
+
+
 
 
