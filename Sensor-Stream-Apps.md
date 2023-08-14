@@ -11,7 +11,7 @@ TCL 40xl (T608M)
 
 # Setup
 
-We have not deployed our apps to the Google Play Store yet. Therefore, for now, you will have to install the apps manually by switching your device to developer mode. Further, you will have to [install](https://developer.android.com/studio) Android studio, connect the smartwatch or smartphone to it, and build our app to transfer it to the devices. 
+We have not deployed our apps to the Google Play Store yet. Therefore, for now, you will have to install the apps manually by switching your device to developer mode. This includes [installing Android Studio](https://developer.android.com/studio), connecting the smartwatch or smartphone to it, and building our app to transfer it to the respective devices. 
 
 Begin by installing android studio following [these](https://developer.android.com/studio/install#linux) instructions. Once downloaded, the on-screen instructions and prompts will guide you to completely install the app. 
 
