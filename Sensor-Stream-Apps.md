@@ -1,13 +1,20 @@
-# Compatibiliy
+# Introduction
 
-The watch app requires Wear OS. We tested it on:
-Samsung Galaxy 5 Watch (SM-R900 and SM-R910)
-Fossil Gen 6 Smartwatch (DW13F2)
+You can find the sensor stream apps in the [sensor-stream-apps repository](https://github.com/wearable-motion-capture/sensor-stream-apps).
 
-The phone app requires Android 10 or newer. We tested it on: 
-Samsung Galaxy A23 5G
-OnePlus Nord N100 (BE2011)
-TCL 40xl (T608M)
+The repository contains two apps for smart devices. One Android app for smartphones and one Wear OS app for smartwatches.
+Together with [arm-pose-estimation](https://github.com/wearable-motion-capture/arm-pose-estimation),
+these apps enable data transfer from smart devices to a remote system through UDP streams via a local network.
+
+The apps are at least compatible with Android 11.0 (Watch App) and Android 10.0 (Phone App).
+They have been tested on:
+
+| Watch App                                    | Phone App                  |
+|----------------------------------------------|----------------------------|
+| Samsung Galaxy Watch 5 (SM-R900 and SM-R910) | Samsung Galaxy A23 5G      |  
+| Fossil Gen 6 Smartwatch (DW13F2)             | OnePlus Nord N100 (BE2011) |
+|                                              | TCL 40xl (T608M)           |
+
 
 # Setup
 
