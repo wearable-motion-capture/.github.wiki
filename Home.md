@@ -1,8 +1,6 @@
 # Welcome to the Wearable Motion Capture Wiki!
 
-Our __wearable motion capture system__ provides arm-pose estimations from a single smartwatch. This allows motion capture of the human arm anytime and anywhere. 
-
-You can find detailed guides and descriptions in the sections of this wiki. If you are looking for a general introduction, the [Overview](https://github.com/wearable-motion-capture/.github/wiki/1.-Overview) is a good place to start.
+You can find detailed guides and descriptions in the sections of this wiki. The content overview is in the menu on the right. If you are looking for a general introduction, the [Overview](https://github.com/wearable-motion-capture/.github/wiki/1.-Overview) is a good place to start.
 
 ![Watch Only GIF](https://github.com/wearable-motion-capture/.github/blob/main/profile/httpdocs/watch_only.gif)
 
