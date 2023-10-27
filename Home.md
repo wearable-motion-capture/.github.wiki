@@ -2,7 +2,7 @@
 
 You can find detailed guides and descriptions in the sections of this wiki. The content overview is in the menu on the right. If you are looking for a general introduction, the [Overview](https://github.com/wearable-motion-capture/.github/wiki/1.-Overview) is a good place to start.
 
-![Watch Only GIF](https://github.com/wearable-motion-capture/.github/blob/main/profile/httpdocs/watch_only.gif)
+![Modes](https://github.com/wearable-motion-capture/.github/blob/main/profile/httpdocs/modes.gif)
 
 This system comes with an associated [scientific paper](https://arxiv.org/abs/2306.13192):
 ```
