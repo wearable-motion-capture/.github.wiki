@@ -1,4 +1,4 @@
-# Welcome to the Wearable Motion Capture Wiki!
+# Welcome to the WearMoCap Wiki!
 
 You can find detailed guides and descriptions in the sections of this wiki. The content overview is in the menu on the right. If you are looking for a general introduction, the [Overview](https://github.com/wearable-motion-capture/.github/wiki/1.-Overview) is a good place to start.
 
